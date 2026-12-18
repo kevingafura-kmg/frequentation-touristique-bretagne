@@ -35,7 +35,6 @@ data/clean/    tables propres produites par le script 01
 R/01\_nettoyage.R   import, mise en forme (format long), export CSV
 R/02\_analyse.R     indicateurs et graphiques (ggplot2)
 figures/       graphiques PNG
-powerbi/       guide de construction du tableau de bord Power BI
 NOTE\_SYNTHESE.md   note de synthèse de 2 pages
 ```
 
